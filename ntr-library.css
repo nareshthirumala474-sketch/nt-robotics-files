@@ -1,10 +1,11 @@
+@import url('https://fonts.googleapis.com/css2?family=Michroma&family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap');
 
 /* NT-ROBOTICS Arduino UNO Projects Library – all rules scoped to #ntr-app (Blogger-safe) */
 #ntr-app{--bg:#060d1f;--bg2:#0b1530;--card:#0f1d3d;--line:#1d3466;--txt:#e6edf9;--mut:#94a3c4;--blue:#2f8cff;--cyan:#22d3ee;--glow:0 0 0 1px #2f8cff55,0 10px 40px -10px #2f8cff88;
- font-family:'Inter','Segoe UI',Roboto,Arial,sans-serif;color:var(--txt);background:radial-gradient(1200px 600px at 80% -10%,#12306b 0%,transparent 60%),var(--bg);line-height:1.65;font-size:16px;min-height:100vh;text-align:left}
+ font-family:'Outfit',system-ui,'Segoe UI',Roboto,Arial,sans-serif;color:var(--txt);background:radial-gradient(1200px 600px at 80% -10%,#12306b 0%,transparent 60%),var(--bg);line-height:1.65;font-size:16px;min-height:100vh;text-align:left}
 #ntr-app *{box-sizing:border-box}
 #ntr-app a{color:var(--cyan);text-decoration:none}
-#ntr-app h1,#ntr-app h2,#ntr-app h3,#ntr-app h4{font-family:'Space Grotesk','Segoe UI',sans-serif;line-height:1.2;margin:0 0 .6em;color:#fff}
+#ntr-app h1,#ntr-app h2,#ntr-app h3,#ntr-app h4{font-family:'Outfit',system-ui,sans-serif;font-weight:700;letter-spacing:-.01em;line-height:1.2;margin:0 0 .6em;color:#fff}
 #ntr-app .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
 #ntr-app .nav{position:sticky;top:0;z-index:50;background:#060d1fcc;backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 #ntr-app .nav .wrap{display:flex;align-items:center;gap:16px;height:64px}
@@ -113,3 +114,18 @@
 @media (max-width:900px){#ntr-app .layout{grid-template-columns:1fr}#ntr-app .toc{position:static;max-height:none}#ntr-app .phead,#ntr-app .about{grid-template-columns:1fr}}
 @media (max-width:560px){#ntr-app .wrap{padding:0 14px}#ntr-app .actions{flex-wrap:wrap}#ntr-app .actions .btn{flex:1 1 auto}#ntr-app .hero{padding:40px 0 22px}#ntr-app .tools .filters{width:100%}#ntr-app .fbtn{flex:1}#ntr-app .nav .wrap{height:auto;padding-top:10px;padding-bottom:10px;flex-wrap:wrap}#ntr-app .nav .links{margin-left:0;width:100%}#ntr-app .diagram svg{min-width:520px}#ntr-app table.t{font-size:13px}#ntr-app .nav .links a{padding:6px 8px;font-size:13px}#ntr-app .sec{padding:18px}#ntr-app .logo{font-size:17px}}
 @media print{#ntr-app .nav,#ntr-app .toc,#ntr-app .actions,#ntr-app .codebar button{display:none}}
+
+/* ---- NT-ROBOTICS engineering typography (matches site theme: Michroma + Outfit) ---- */
+#ntr-app{--fd:'Michroma','Orbitron',system-ui,sans-serif;--fm:'JetBrains Mono',ui-monospace,Consolas,monospace;-webkit-font-smoothing:antialiased;font-weight:400}
+#ntr-app .hero h1,#ntr-app .ph h1,#ntr-app h1{font-family:var(--fd);font-weight:400;text-transform:uppercase;letter-spacing:.04em;line-height:1.25;font-size:clamp(22px,3.6vw,40px)}
+#ntr-app h2{font-family:var(--fd);font-weight:400;text-transform:uppercase;letter-spacing:.06em;font-size:clamp(15px,1.7vw,19px)}
+#ntr-app .logo,#ntr-app .logo b{font-family:var(--fd);font-weight:400;letter-spacing:.12em;font-size:16px}
+#ntr-app .nav .links a{font-family:'Outfit',sans-serif;font-weight:500;letter-spacing:.02em}
+#ntr-app .eyebrow,#ntr-app .badge,#ntr-app .num,#ntr-app .chips span,#ntr-app .stat,#ntr-app .crumb{font-family:var(--fm);letter-spacing:.04em}
+#ntr-app .eyebrow{text-transform:uppercase;font-size:11px}
+#ntr-app .card h3{font-family:'Outfit',sans-serif;font-weight:600;font-size:18px;letter-spacing:0}
+#ntr-app table th{font-family:var(--fm);text-transform:uppercase;font-size:12px;letter-spacing:.06em}
+#ntr-app table td{font-variant-numeric:tabular-nums}
+#ntr-app .btn{font-family:'Outfit',sans-serif;font-weight:600;letter-spacing:.02em}
+#ntr-app p,#ntr-app li{font-weight:300;line-height:1.75}
+#ntr-app b,#ntr-app strong{font-weight:600}
