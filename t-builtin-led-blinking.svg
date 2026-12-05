@@ -1,0 +1,28 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 225' preserveAspectRatio='xMidYMid slice' font-family='Segoe UI,Roboto,Arial,sans-serif'>
+<defs>
+<radialGradient id='t1bg' cx='70%' cy='20%' r='90%'><stop offset='0' stop-color='#22d3ee' stop-opacity='.35'/><stop offset='.45' stop-color='#0d1a3a'/><stop offset='1' stop-color='#050a18'/></radialGradient>
+<linearGradient id='t1glass' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#13306a'/><stop offset='1' stop-color='#0a1838'/></linearGradient>
+<linearGradient id='t1beam' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#22d3ee' stop-opacity='.55'/><stop offset='1' stop-color='#22d3ee' stop-opacity='0'/></linearGradient>
+<linearGradient id='t1panel' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#1d4ed8'/><stop offset='1' stop-color='#0b2a7a'/></linearGradient>
+<linearGradient id='t1sweep' x1='0' y1='1' x2='1' y2='0'><stop offset='0' stop-color='#22d3ee' stop-opacity='0'/><stop offset='1' stop-color='#22d3ee' stop-opacity='.45'/></linearGradient>
+<filter id='t1glow' x='-80%' y='-80%' width='260%' height='260%'><feGaussianBlur stdDeviation='6'/></filter>
+<marker id='t1arr' markerWidth='8' markerHeight='8' refX='4' refY='4' orient='auto'><path d='M0 0 L8 4 L0 8z' fill='#22d3ee'/></marker>
+<pattern id='t1grid' width='24' height='24' patternUnits='userSpaceOnUse'><path d='M24 0H0V24' fill='none' stroke='#ffffff' stroke-opacity='.04'/></pattern>
+</defs>
+<rect width='400' height='225' fill='url(#t1bg)'/><rect width='400' height='225' fill='url(#t1grid)'/><path d='M340 60 h50 l12 12 h25' stroke='#22d3ee' stroke-opacity='.12' fill='none'/><circle cx='427' cy='72' r='2.5' fill='#22d3ee' fill-opacity='.35'/><path d='M40 100 h110 l12 12 h55' stroke='#22d3ee' stroke-opacity='.12' fill='none'/><circle cx='217' cy='112' r='2.5' fill='#22d3ee' fill-opacity='.35'/><path d='M280 160 h100 l12 12 h50' stroke='#22d3ee' stroke-opacity='.12' fill='none'/><circle cx='442' cy='172' r='2.5' fill='#22d3ee' fill-opacity='.35'/><path d='M40 80 h110 l12 12 h55' stroke='#22d3ee' stroke-opacity='.12' fill='none'/><circle cx='217' cy='92' r='2.5' fill='#22d3ee' fill-opacity='.35'/><path d='M220 20 h100 l12 12 h50' stroke='#22d3ee' stroke-opacity='.12' fill='none'/><circle cx='382' cy='32' r='2.5' fill='#22d3ee' fill-opacity='.35'/><path d='M260 20 h80 l12 12 h40' stroke='#22d3ee' stroke-opacity='.12' fill='none'/><circle cx='392' cy='32' r='2.5' fill='#22d3ee' fill-opacity='.35'/><path d='M340 90 h50 l12 12 h25' stroke='#22d3ee' stroke-opacity='.12' fill='none'/><circle cx='427' cy='102' r='2.5' fill='#22d3ee' fill-opacity='.35'/>
+<g transform='translate(200 118)'>
+<rect x='-92' y='-58' width='184' height='116' rx='14' fill='url(#t1glass)' stroke='#22d3ee' stroke-opacity='.5'/>
+<rect x='-70' y='-46' width='120' height='9' rx='2' fill='#0a1226'/><rect x='-40' y='37' width='110' height='9' rx='2' fill='#0a1226'/>
+<rect x='-68' y='-44' width='5' height='5' fill='#94a3b8' opacity='.6'/><rect x='-57' y='-44' width='5' height='5' fill='#94a3b8' opacity='.6'/><rect x='-46' y='-44' width='5' height='5' fill='#94a3b8' opacity='.6'/><rect x='-35' y='-44' width='5' height='5' fill='#94a3b8' opacity='.6'/><rect x='-24' y='-44' width='5' height='5' fill='#94a3b8' opacity='.6'/><rect x='-13' y='-44' width='5' height='5' fill='#94a3b8' opacity='.6'/><rect x='-2' y='-44' width='5' height='5' fill='#94a3b8' opacity='.6'/><rect x='9' y='-44' width='5' height='5' fill='#94a3b8' opacity='.6'/><rect x='20' y='-44' width='5' height='5' fill='#94a3b8' opacity='.6'/><rect x='31' y='-44' width='5' height='5' fill='#94a3b8' opacity='.6'/><rect x='42' y='-44' width='5' height='5' fill='#94a3b8' opacity='.6'/>
+<rect x='-10' y='-10' width='60' height='26' rx='3' fill='#0a1226' stroke='#334155'/>
+<rect x='-108' y='-30' width='26' height='24' rx='3' fill='#cbd5e1' opacity='.85'/>
+<text x='20' y='7' font-size='9' fill='#64748b' text-anchor='middle' font-weight='700'>ATMEGA328P</text>
+<circle cx='-52' cy='-22' r='18' fill='#22d3ee' opacity='.25' filter='url(#t1glow)'/><circle cx='-52' cy='-22' r='6' fill='#fff7d6'/><circle cx='-52' cy='-22' r='9' fill='none' stroke='#22d3ee' stroke-width='2' filter='url(#t1glow)'/>
+<circle cx='-52' cy='-22' r='24' fill='none' stroke='#22d3ee' stroke-opacity='.35'/><circle cx='-52' cy='-22' r='36' fill='none' stroke='#22d3ee' stroke-opacity='.15'/>
+<text x='-52' y='8' font-size='10' fill='#22d3ee' text-anchor='middle' font-weight='800'>L · D13</text></g>
+<g transform='translate(14 14)'><rect width='86' height='24' rx='12' fill='#ffffff' fill-opacity='.08' stroke='#ffffff' stroke-opacity='.18'/>
+<circle cx='14' cy='12' r='4' fill='#22d3ee'/><text x='24' y='16.5' font-size='11' font-weight='800' fill='#fff' letter-spacing='1'>P01</text>
+<text x='50' y='16.5' font-size='9' font-weight='700' fill='#cbd5e1'>UNO</text></g>
+<text x='388' y='212' font-size='64' font-weight='900' fill='#fff' fill-opacity='.06' text-anchor='end'>01</text>
+<rect x='.5' y='.5' width='399' height='224' fill='none' stroke='#fff' stroke-opacity='.06'/>
+</svg>

@@ -22,6 +22,23 @@
 
   /* ---------- library page ---------- */
 
+  var DBASE = CFG.dataBaseUrl || PDF_BASE;
+  function thumbImg(p){return '<img src="'+DBASE+'t-'+p.slug+'.svg" alt="" loading="lazy" decoding="async" width="400" height="225">'}
+  var pending={};
+  function loadFull(p,cb){
+    if(p._full){cb&&cb();return}
+    if(pending[p.slug]){if(cb)pending[p.slug].push(cb);return}
+    pending[p.slug]=cb?[cb]:[];
+    var s=document.createElement('script');s.src=DBASE+'p-'+p.slug+'.js';s.async=true;
+    s.onload=function(){var f=(window.NTR_P||{})[p.slug];if(f){for(var k in f)p[k]=f[k];p._full=1}var q=pending[p.slug];delete pending[p.slug];q.forEach(function(fn){fn()})};
+    s.onerror=function(){delete pending[p.slug];view.innerHTML='<div class="wrap" style="padding:60px 0;text-align:center;color:var(--mut)">Could not load this project. Please check your connection and refresh.</div>'};
+    document.head.appendChild(s);
+  }
+  function openProject(p){
+    if(p._full){renderProject(p);return}
+    view.innerHTML='<div class="wrap" style="padding:80px 0;text-align:center"><div class="ntr-spin"></div><p style="color:var(--mut);margin-top:16px">Loading '+h(p.title)+'…</p></div>';
+    loadFull(p,function(){if(location.hash.indexOf(p.slug)>-1)renderProject(p)});
+  }
   function renderLibrary(){
     var CATS=D.cats, R=D.roadmap, built=P.length, total=R.length;
     var bySlug={}; P.forEach(function(p){bySlug[p.num]=p});
@@ -43,7 +60,7 @@
     '<div class="gh"><h2 id="ntr-title">All projects</h2><span id="ntr-count"></span></div>'+
     '<div class="grid" id="ntr-grid">'+P.map(function(p,i){return(
       '<article class="card" style="animation-delay:'+(i%12*50)+'ms" data-cat="'+p.cat+'" data-level="'+p.level+'" data-text="'+h((p.title+' '+p.short+' '+p.components.map(function(c){return C[c[0]][0]}).join(' ')).toLowerCase())+'">'+
-      '<a class="thumb" href="#/project/'+p.slug+'" aria-label="'+h(p.title)+'">'+p.thumb+'</a><div class="body">'+
+      '<a class="thumb" href="#/project/'+p.slug+'" aria-label="'+h(p.title)+'">'+thumbImg(p)+'</a><div class="body">'+
       '<div class="meta"><span class="num">P'+String(p.num).padStart(2,'0')+'</span><span class="badge b-'+p.level+'">'+p.level+'</span><span class="num">⏱ '+p.time+'</span></div>'+
       '<h3>'+h(p.title)+'</h3><p>'+h(p.short)+'</p><div class="chips">'+chips(p)+'</div>'+
       '<div class="actions"><a class="btn btn-p" href="#/project/'+p.slug+'">View Project</a><a class="btn btn-o" href="'+pdfUrl(p)+'" target="_blank" rel="noopener" download>⬇ PDF</a></div></div></article>')}).join('')+'</div>'+
@@ -69,6 +86,8 @@
     seg('ntr-lvl','lvl','l'); seg('ntr-show','show','s');
     app.querySelectorAll('.cat').forEach(function(b){b.addEventListener('click',function(){app.querySelectorAll('.cat').forEach(function(x){x.classList.remove('on')});b.classList.add('on');state.cat=b.dataset.c;apply()})});
     apply();
+    app.querySelectorAll('#ntr-grid .card').forEach(function(c){var slug=c.querySelector('.thumb').getAttribute('href').split('/').pop();var p=P.filter(function(x){return x.slug===slug})[0];
+      var go=function(){if(p)loadFull(p)};c.addEventListener('mouseenter',go,{once:true});c.addEventListener('touchstart',go,{once:true,passive:true})});
   }
 
   /* ---------- project page ---------- */
@@ -106,7 +125,7 @@
     view.innerHTML='<div class="wrap"><div class="crumb"><a href="#/">Library</a> › Project '+String(p.num).padStart(2,'0')+'</div>'+
       '<header class="phead"><div><div class="meta" style="margin-bottom:12px"><span class="num">PROJECT '+String(p.num).padStart(2,'0')+'</span><span class="badge b-'+p.level+'">'+p.level+'</span><span class="num">⏱ '+p.time+'</span></div>'+
       '<h1>'+h(p.title)+'</h1><p style="color:var(--mut)">'+h(p.short)+'</p><div class="actions"><a class="btn btn-p" href="'+pdfUrl(p)+'" target="_blank" rel="noopener" download>⬇ Download PDF</a><button class="btn btn-o" data-dl>⬇ Download .ino</button><a class="btn btn-o" href="#/">← All Projects</a></div></div>'+
-      '<div class="thumb">'+p.thumb+'</div></header>'+
+      '<div class="thumb">'+thumbImg(p)+'</div></header>'+
       '<div class="layout"><nav class="toc"><b style="color:#fff;display:block;padding:4px 8px">On this page</b>'+SECS.map(function(s){return'<a href="javascript:void(0)" data-go="s-'+s[0]+'">'+s[1]+'</a>'}).join('')+'</nav><div>'+b.join('')+
       '<div class="pager">'+(prev?'<a class="btn btn-o" href="#/project/'+prev.slug+'">← '+h(prev.title)+'</a>':'<span></span>')+(next?'<a class="btn btn-o" href="#/project/'+next.slug+'">'+h(next.title)+' →</a>':'')+'</div></div></div></div>';
     view.querySelectorAll('[data-go]').forEach(function(a){a.addEventListener('click',function(){document.getElementById(a.dataset.go).scrollIntoView({behavior:'smooth'})})});
@@ -119,7 +138,7 @@
   function route(){
     var m=location.hash.match(/^#\/project\/([\w-]+)/), p=m&&P.filter(function(x){return x.slug===m[1]})[0];
     app.querySelectorAll('.nav .links a').forEach(function(a){a.classList.remove('on')});
-    if(p){renderProject(p)}else{renderLibrary();var k=location.hash.replace('#/','');var el=k&&document.getElementById(k);app.querySelector('.nav .links a[data-r="'+(k||'home')+'"]')&&app.querySelector('.nav .links a[data-r="'+(k||'home')+'"]').classList.add('on');if(el){el.scrollIntoView({behavior:'smooth'});return}}
+    if(p){openProject(p)}else{renderLibrary();var k=location.hash.replace('#/','');var el=k&&document.getElementById(k);app.querySelector('.nav .links a[data-r="'+(k||'home')+'"]')&&app.querySelector('.nav .links a[data-r="'+(k||'home')+'"]').classList.add('on');if(el){el.scrollIntoView({behavior:'smooth'});return}}
     app.scrollIntoView({block:'start'});window.scrollTo(0,app.getBoundingClientRect().top+window.pageYOffset-0);
   }
   window.addEventListener('hashchange',route);route();

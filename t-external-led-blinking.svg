@@ -1,0 +1,27 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 225' preserveAspectRatio='xMidYMid slice' font-family='Segoe UI,Roboto,Arial,sans-serif'>
+<defs>
+<radialGradient id='t2bg' cx='70%' cy='20%' r='90%'><stop offset='0' stop-color='#f43f5e' stop-opacity='.35'/><stop offset='.45' stop-color='#0d1a3a'/><stop offset='1' stop-color='#050a18'/></radialGradient>
+<linearGradient id='t2glass' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#13306a'/><stop offset='1' stop-color='#0a1838'/></linearGradient>
+<linearGradient id='t2beam' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#f43f5e' stop-opacity='.55'/><stop offset='1' stop-color='#f43f5e' stop-opacity='0'/></linearGradient>
+<linearGradient id='t2panel' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#1d4ed8'/><stop offset='1' stop-color='#0b2a7a'/></linearGradient>
+<linearGradient id='t2sweep' x1='0' y1='1' x2='1' y2='0'><stop offset='0' stop-color='#f43f5e' stop-opacity='0'/><stop offset='1' stop-color='#f43f5e' stop-opacity='.45'/></linearGradient>
+<filter id='t2glow' x='-80%' y='-80%' width='260%' height='260%'><feGaussianBlur stdDeviation='6'/></filter>
+<marker id='t2arr' markerWidth='8' markerHeight='8' refX='4' refY='4' orient='auto'><path d='M0 0 L8 4 L0 8z' fill='#f43f5e'/></marker>
+<pattern id='t2grid' width='24' height='24' patternUnits='userSpaceOnUse'><path d='M24 0H0V24' fill='none' stroke='#ffffff' stroke-opacity='.04'/></pattern>
+</defs>
+<rect width='400' height='225' fill='url(#t2bg)'/><rect width='400' height='225' fill='url(#t2grid)'/><path d='M20 30 h50 l12 12 h25' stroke='#f43f5e' stroke-opacity='.12' fill='none'/><circle cx='107' cy='42' r='2.5' fill='#f43f5e' fill-opacity='.35'/><path d='M80 130 h80 l12 12 h40' stroke='#f43f5e' stroke-opacity='.12' fill='none'/><circle cx='212' cy='142' r='2.5' fill='#f43f5e' fill-opacity='.35'/><path d='M100 100 h40 l12 12 h20' stroke='#f43f5e' stroke-opacity='.12' fill='none'/><circle cx='172' cy='112' r='2.5' fill='#f43f5e' fill-opacity='.35'/><path d='M240 70 h100 l12 12 h50' stroke='#f43f5e' stroke-opacity='.12' fill='none'/><circle cx='402' cy='82' r='2.5' fill='#f43f5e' fill-opacity='.35'/><path d='M200 180 h110 l12 12 h55' stroke='#f43f5e' stroke-opacity='.12' fill='none'/><circle cx='377' cy='192' r='2.5' fill='#f43f5e' fill-opacity='.35'/><path d='M140 180 h40 l12 12 h20' stroke='#f43f5e' stroke-opacity='.12' fill='none'/><circle cx='212' cy='192' r='2.5' fill='#f43f5e' fill-opacity='.35'/><path d='M200 20 h110 l12 12 h55' stroke='#f43f5e' stroke-opacity='.12' fill='none'/><circle cx='377' cy='32' r='2.5' fill='#f43f5e' fill-opacity='.35'/>
+<g transform='translate(200 112)'>
+<path d='M-150 60 H-70 M70 60 H150' stroke='#334155' stroke-width='3'/>
+<circle cx='-20' cy='-20' r='58' fill='#f43f5e' opacity='.28' filter='url(#t2glow)'/>
+<path d='M-44 -12 a24 24 0 0 1 48 0 v46 h-48z' fill='#f43f5e' opacity='.95'/><path d='M-36 -14 a14 14 0 0 1 14 -14' stroke='#fff' stroke-opacity='.7' stroke-width='4' fill='none' stroke-linecap='round'/>
+<rect x='-50' y='32' width='60' height='8' rx='2' fill='#f43f5e'/>
+<path d='M-34 40 V60 H-70 M-6 40 V72 H40' stroke='#cbd5e1' stroke-width='3' fill='none'/>
+<g transform='translate(70 60)'><rect x='-28' y='-10' width='56' height='20' rx='9' fill='#e7d7b0'/><rect x='-16' y='-10' width='5' height='20' fill='#dc2626'/><rect x='-5' y='-10' width='5' height='20' fill='#dc2626'/><rect x='6' y='-10' width='5' height='20' fill='#78350f'/><rect x='18' y='-10' width='3' height='20' fill='#ca8a04'/></g>
+<text x='70' y='92' font-size='10' fill='#94a3b8' text-anchor='middle' font-weight='700'>220 Ω</text>
+<text x='-20' y='-90' font-size='11' fill='#f43f5e' text-anchor='middle' font-weight='800' letter-spacing='2'>D8 → LED</text></g>
+<g transform='translate(14 14)'><rect width='86' height='24' rx='12' fill='#ffffff' fill-opacity='.08' stroke='#ffffff' stroke-opacity='.18'/>
+<circle cx='14' cy='12' r='4' fill='#f43f5e'/><text x='24' y='16.5' font-size='11' font-weight='800' fill='#fff' letter-spacing='1'>P02</text>
+<text x='50' y='16.5' font-size='9' font-weight='700' fill='#cbd5e1'>UNO</text></g>
+<text x='388' y='212' font-size='64' font-weight='900' fill='#fff' fill-opacity='.06' text-anchor='end'>02</text>
+<rect x='.5' y='.5' width='399' height='224' fill='none' stroke='#fff' stroke-opacity='.06'/>
+</svg>

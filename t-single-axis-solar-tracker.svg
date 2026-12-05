@@ -1,0 +1,28 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 225' preserveAspectRatio='xMidYMid slice' font-family='Segoe UI,Roboto,Arial,sans-serif'>
+<defs>
+<radialGradient id='t5bg' cx='70%' cy='20%' r='90%'><stop offset='0' stop-color='#fb923c' stop-opacity='.35'/><stop offset='.45' stop-color='#0d1a3a'/><stop offset='1' stop-color='#050a18'/></radialGradient>
+<linearGradient id='t5glass' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#13306a'/><stop offset='1' stop-color='#0a1838'/></linearGradient>
+<linearGradient id='t5beam' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#fb923c' stop-opacity='.55'/><stop offset='1' stop-color='#fb923c' stop-opacity='0'/></linearGradient>
+<linearGradient id='t5panel' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#1d4ed8'/><stop offset='1' stop-color='#0b2a7a'/></linearGradient>
+<linearGradient id='t5sweep' x1='0' y1='1' x2='1' y2='0'><stop offset='0' stop-color='#fb923c' stop-opacity='0'/><stop offset='1' stop-color='#fb923c' stop-opacity='.45'/></linearGradient>
+<filter id='t5glow' x='-80%' y='-80%' width='260%' height='260%'><feGaussianBlur stdDeviation='6'/></filter>
+<marker id='t5arr' markerWidth='8' markerHeight='8' refX='4' refY='4' orient='auto'><path d='M0 0 L8 4 L0 8z' fill='#fb923c'/></marker>
+<pattern id='t5grid' width='24' height='24' patternUnits='userSpaceOnUse'><path d='M24 0H0V24' fill='none' stroke='#ffffff' stroke-opacity='.04'/></pattern>
+</defs>
+<rect width='400' height='225' fill='url(#t5bg)'/><rect width='400' height='225' fill='url(#t5grid)'/><path d='M200 100 h40 l12 12 h20' stroke='#fb923c' stroke-opacity='.12' fill='none'/><circle cx='272' cy='112' r='2.5' fill='#fb923c' fill-opacity='.35'/><path d='M120 160 h40 l12 12 h20' stroke='#fb923c' stroke-opacity='.12' fill='none'/><circle cx='192' cy='172' r='2.5' fill='#fb923c' fill-opacity='.35'/><path d='M40 70 h90 l12 12 h45' stroke='#fb923c' stroke-opacity='.12' fill='none'/><circle cx='187' cy='82' r='2.5' fill='#fb923c' fill-opacity='.35'/><path d='M120 170 h100 l12 12 h50' stroke='#fb923c' stroke-opacity='.12' fill='none'/><circle cx='282' cy='182' r='2.5' fill='#fb923c' fill-opacity='.35'/><path d='M40 190 h70 l12 12 h35' stroke='#fb923c' stroke-opacity='.12' fill='none'/><circle cx='157' cy='202' r='2.5' fill='#fb923c' fill-opacity='.35'/><path d='M100 20 h100 l12 12 h50' stroke='#fb923c' stroke-opacity='.12' fill='none'/><circle cx='262' cy='32' r='2.5' fill='#fb923c' fill-opacity='.35'/><path d='M80 100 h100 l12 12 h50' stroke='#fb923c' stroke-opacity='.12' fill='none'/><circle cx='242' cy='112' r='2.5' fill='#fb923c' fill-opacity='.35'/>
+<g>
+<circle cx='96' cy='70' r='44' fill='#fb923c' opacity='.35' filter='url(#t5glow)'/><circle cx='96' cy='70' r='24' fill='#fde68a'/>
+<path d='M130.0 70.0 L142.0 70.0' stroke='#fde68a' stroke-width='3' stroke-linecap='round'/><path d='M120.0512011516848 94.03205615758245 L128.5398603816912 102.51395833084683' stroke='#fde68a' stroke-width='3' stroke-linecap='round'/><path d='M96.02707510816494 103.99998921968238 L96.03663102869373 115.9999854148644' stroke='#fde68a' stroke-width='3' stroke-linecap='round'/><path d='M71.98710407611982 94.07033089404669 L63.51196433827976 102.56574179782788' stroke='#fde68a' stroke-width='3' stroke-linecap='round'/><path d='M62.00004312126366 70.05415019916055 L50.00005834053318 70.07326203415839' stroke='#fde68a' stroke-width='3' stroke-linecap='round'/><path d='M71.91055462746273 46.006279537271794 L63.40839743715545 37.53790760925007' stroke='#fde68a' stroke-width='3' stroke-linecap='round'/><path d='M95.91877474418243 36.00009702281759 L95.89010700683505 24.00013126616497' stroke='#fde68a' stroke-width='3' stroke-linecap='round'/><path d='M119.97452978628638 45.89145542496463 L128.43612853438745 37.38255733965803' stroke='#fde68a' stroke-width='3' stroke-linecap='round'/>
+<path d='M120 92 L230 140' stroke='#fde68a' stroke-opacity='.4' stroke-dasharray='4 6' stroke-width='2'/>
+<g transform='translate(260 150) rotate(-28)'><rect x='-70' y='-8' width='140' height='16' rx='2' fill='url(#t5panel)' stroke='#93c5fd' stroke-width='1.5'/>
+<path d='M-50 -8 V8' stroke='#93c5fd' stroke-opacity='.6'/><path d='M-30 -8 V8' stroke='#93c5fd' stroke-opacity='.6'/><path d='M-10 -8 V8' stroke='#93c5fd' stroke-opacity='.6'/><path d='M10 -8 V8' stroke='#93c5fd' stroke-opacity='.6'/><path d='M30 -8 V8' stroke='#93c5fd' stroke-opacity='.6'/><path d='M50 -8 V8' stroke='#93c5fd' stroke-opacity='.6'/>
+<circle cx='-66' cy='-14' r='5' fill='#fde68a'/><circle cx='66' cy='-14' r='5' fill='#fde68a'/></g>
+<path d='M260 150 V196' stroke='#64748b' stroke-width='6'/><circle cx='260' cy='150' r='8' fill='#1e3a8a' stroke='#fb923c' stroke-width='2'/>
+<path d='M210 104 a60 60 0 0 1 100 -10' stroke='#fb923c' stroke-width='2.5' fill='none' marker-end='url(#t5arr)'/>
+<path d='M0 196 H400 V225 H0z' fill='#0a1226'/></g>
+<g transform='translate(14 14)'><rect width='86' height='24' rx='12' fill='#ffffff' fill-opacity='.08' stroke='#ffffff' stroke-opacity='.18'/>
+<circle cx='14' cy='12' r='4' fill='#fb923c'/><text x='24' y='16.5' font-size='11' font-weight='800' fill='#fff' letter-spacing='1'>P05</text>
+<text x='50' y='16.5' font-size='9' font-weight='700' fill='#cbd5e1'>UNO</text></g>
+<text x='388' y='212' font-size='64' font-weight='900' fill='#fff' fill-opacity='.06' text-anchor='end'>05</text>
+<rect x='.5' y='.5' width='399' height='224' fill='none' stroke='#fff' stroke-opacity='.06'/>
+</svg>

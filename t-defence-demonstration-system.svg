@@ -1,0 +1,26 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 225' preserveAspectRatio='xMidYMid slice' font-family='Segoe UI,Roboto,Arial,sans-serif'>
+<defs>
+<radialGradient id='t6bg' cx='70%' cy='20%' r='90%'><stop offset='0' stop-color='#a78bfa' stop-opacity='.35'/><stop offset='.45' stop-color='#0d1a3a'/><stop offset='1' stop-color='#050a18'/></radialGradient>
+<linearGradient id='t6glass' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#13306a'/><stop offset='1' stop-color='#0a1838'/></linearGradient>
+<linearGradient id='t6beam' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#a78bfa' stop-opacity='.55'/><stop offset='1' stop-color='#a78bfa' stop-opacity='0'/></linearGradient>
+<linearGradient id='t6panel' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#1d4ed8'/><stop offset='1' stop-color='#0b2a7a'/></linearGradient>
+<linearGradient id='t6sweep' x1='0' y1='1' x2='1' y2='0'><stop offset='0' stop-color='#a78bfa' stop-opacity='0'/><stop offset='1' stop-color='#a78bfa' stop-opacity='.45'/></linearGradient>
+<filter id='t6glow' x='-80%' y='-80%' width='260%' height='260%'><feGaussianBlur stdDeviation='6'/></filter>
+<marker id='t6arr' markerWidth='8' markerHeight='8' refX='4' refY='4' orient='auto'><path d='M0 0 L8 4 L0 8z' fill='#a78bfa'/></marker>
+<pattern id='t6grid' width='24' height='24' patternUnits='userSpaceOnUse'><path d='M24 0H0V24' fill='none' stroke='#ffffff' stroke-opacity='.04'/></pattern>
+</defs>
+<rect width='400' height='225' fill='url(#t6bg)'/><rect width='400' height='225' fill='url(#t6grid)'/><path d='M280 40 h80 l12 12 h40' stroke='#a78bfa' stroke-opacity='.12' fill='none'/><circle cx='412' cy='52' r='2.5' fill='#a78bfa' fill-opacity='.35'/><path d='M-20 30 h60 l12 12 h30' stroke='#a78bfa' stroke-opacity='.12' fill='none'/><circle cx='82' cy='42' r='2.5' fill='#a78bfa' fill-opacity='.35'/><path d='M200 170 h90 l12 12 h45' stroke='#a78bfa' stroke-opacity='.12' fill='none'/><circle cx='347' cy='182' r='2.5' fill='#a78bfa' fill-opacity='.35'/><path d='M140 20 h110 l12 12 h55' stroke='#a78bfa' stroke-opacity='.12' fill='none'/><circle cx='317' cy='32' r='2.5' fill='#a78bfa' fill-opacity='.35'/><path d='M240 80 h50 l12 12 h25' stroke='#a78bfa' stroke-opacity='.12' fill='none'/><circle cx='327' cy='92' r='2.5' fill='#a78bfa' fill-opacity='.35'/><path d='M340 80 h80 l12 12 h40' stroke='#a78bfa' stroke-opacity='.12' fill='none'/><circle cx='472' cy='92' r='2.5' fill='#a78bfa' fill-opacity='.35'/><path d='M240 40 h90 l12 12 h45' stroke='#a78bfa' stroke-opacity='.12' fill='none'/><circle cx='387' cy='52' r='2.5' fill='#a78bfa' fill-opacity='.35'/>
+<g><clipPath id='t6half'><rect x='0' y='0' width='400' height='196'/></clipPath><g clip-path='url(#t6half)'><circle cx='160' cy='196' r='40' fill='none' stroke='#a78bfa' stroke-opacity='.35'/><circle cx='160' cy='196' r='80' fill='none' stroke='#a78bfa' stroke-opacity='.35'/><circle cx='160' cy='196' r='120' fill='none' stroke='#a78bfa' stroke-opacity='.35'/><circle cx='160' cy='196' r='160' fill='none' stroke='#a78bfa' stroke-opacity='.35'/><path d='M160 196 L298.6119418106718 116.0829831170173' stroke='#a78bfa' stroke-opacity='.15'/><path d='M160 196 L240.16588015656325 57.531838826669116' stroke='#a78bfa' stroke-opacity='.15'/><path d='M160 196 L160.28741213261364 36.0002581431269' stroke='#a78bfa' stroke-opacity='.15'/><path d='M160 196 L80.33210426595576 57.24472482348838' stroke='#a78bfa' stroke-opacity='.15'/><path d='M160 196 L21.676066271561297 115.58551524824341' stroke='#a78bfa' stroke-opacity='.15'/>
+<path d='M160 196 L273 83 A160 160 0 0 1 300 118 z' fill='url(#t6sweep)'/><path d='M160 196 L273 83' stroke='#a78bfa' stroke-width='2.5' filter='url(#t6glow)'/></g>
+<circle cx='234' cy='120' r='4' fill='#4ade80' filter='url(#t6glow)'/><circle cx='120' cy='110' r='3' fill='#4ade80' opacity='.6'/><circle cx='200' cy='70' r='3' fill='#4ade80' opacity='.4'/>
+<text x='242' y='116' font-size='8' fill='#4ade80' font-weight='700'>SIM</text>
+<g transform='translate(340 120)'><path d='M0 -70 C14 -52 16 -22 12 30 H-12 C-16 -22 -14 -52 0 -70z' fill='#e2e8f0'/><circle cx='0' cy='-30' r='6' fill='#a78bfa'/>
+<path d='M-12 10 L-26 40 L-12 34z M12 10 L26 40 L12 34z' fill='#a78bfa'/><rect x='-9' y='30' width='18' height='8' fill='#64748b'/><rect x='-24' y='38' width='48' height='38' rx='3' fill='#1e293b'/>
+<text x='0' y='60' font-size='7' fill='#94a3b8' text-anchor='middle' font-weight='700'>STATIC</text><text x='0' y='69' font-size='7' fill='#94a3b8' text-anchor='middle' font-weight='700'>PROP</text></g>
+<path d='M0 196 H400 V225 H0z' fill='#0a1226'/><path d='M0 196 H400' stroke='#a78bfa' stroke-opacity='.4'/></g>
+<g transform='translate(14 14)'><rect width='86' height='24' rx='12' fill='#ffffff' fill-opacity='.08' stroke='#ffffff' stroke-opacity='.18'/>
+<circle cx='14' cy='12' r='4' fill='#a78bfa'/><text x='24' y='16.5' font-size='11' font-weight='800' fill='#fff' letter-spacing='1'>P06</text>
+<text x='50' y='16.5' font-size='9' font-weight='700' fill='#cbd5e1'>UNO</text></g>
+<text x='388' y='212' font-size='64' font-weight='900' fill='#fff' fill-opacity='.06' text-anchor='end'>06</text>
+<rect x='.5' y='.5' width='399' height='224' fill='none' stroke='#fff' stroke-opacity='.06'/>
+</svg>

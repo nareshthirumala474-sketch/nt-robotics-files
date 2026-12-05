@@ -1,0 +1,29 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 225' preserveAspectRatio='xMidYMid slice' font-family='Segoe UI,Roboto,Arial,sans-serif'>
+<defs>
+<radialGradient id='t3bg' cx='70%' cy='20%' r='90%'><stop offset='0' stop-color='#facc15' stop-opacity='.35'/><stop offset='.45' stop-color='#0d1a3a'/><stop offset='1' stop-color='#050a18'/></radialGradient>
+<linearGradient id='t3glass' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#13306a'/><stop offset='1' stop-color='#0a1838'/></linearGradient>
+<linearGradient id='t3beam' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#facc15' stop-opacity='.55'/><stop offset='1' stop-color='#facc15' stop-opacity='0'/></linearGradient>
+<linearGradient id='t3panel' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#1d4ed8'/><stop offset='1' stop-color='#0b2a7a'/></linearGradient>
+<linearGradient id='t3sweep' x1='0' y1='1' x2='1' y2='0'><stop offset='0' stop-color='#facc15' stop-opacity='0'/><stop offset='1' stop-color='#facc15' stop-opacity='.45'/></linearGradient>
+<filter id='t3glow' x='-80%' y='-80%' width='260%' height='260%'><feGaussianBlur stdDeviation='6'/></filter>
+<marker id='t3arr' markerWidth='8' markerHeight='8' refX='4' refY='4' orient='auto'><path d='M0 0 L8 4 L0 8z' fill='#facc15'/></marker>
+<pattern id='t3grid' width='24' height='24' patternUnits='userSpaceOnUse'><path d='M24 0H0V24' fill='none' stroke='#ffffff' stroke-opacity='.04'/></pattern>
+</defs>
+<rect width='400' height='225' fill='url(#t3bg)'/><rect width='400' height='225' fill='url(#t3grid)'/><path d='M340 90 h60 l12 12 h30' stroke='#facc15' stroke-opacity='.12' fill='none'/><circle cx='442' cy='102' r='2.5' fill='#facc15' fill-opacity='.35'/><path d='M280 130 h50 l12 12 h25' stroke='#facc15' stroke-opacity='.12' fill='none'/><circle cx='367' cy='142' r='2.5' fill='#facc15' fill-opacity='.35'/><path d='M280 20 h80 l12 12 h40' stroke='#facc15' stroke-opacity='.12' fill='none'/><circle cx='412' cy='32' r='2.5' fill='#facc15' fill-opacity='.35'/><path d='M120 190 h70 l12 12 h35' stroke='#facc15' stroke-opacity='.12' fill='none'/><circle cx='237' cy='202' r='2.5' fill='#facc15' fill-opacity='.35'/><path d='M320 170 h110 l12 12 h55' stroke='#facc15' stroke-opacity='.12' fill='none'/><circle cx='497' cy='182' r='2.5' fill='#facc15' fill-opacity='.35'/><path d='M60 140 h70 l12 12 h35' stroke='#facc15' stroke-opacity='.12' fill='none'/><circle cx='177' cy='152' r='2.5' fill='#facc15' fill-opacity='.35'/><path d='M300 60 h100 l12 12 h50' stroke='#facc15' stroke-opacity='.12' fill='none'/><circle cx='462' cy='72' r='2.5' fill='#facc15' fill-opacity='.35'/>
+<g>
+<path d='M322 44 a22 22 0 1 0 18 34 a18 18 0 1 1 -18 -34z' fill='#fef3c7' opacity='.9'/>
+<circle cx='60' cy='40' r='1.4' fill='#fff' opacity='.7'/><circle cx='110' cy='28' r='1.4' fill='#fff' opacity='.7'/><circle cx='160' cy='52' r='1.4' fill='#fff' opacity='.7'/><circle cx='250' cy='30' r='1.4' fill='#fff' opacity='.7'/><circle cx='290' cy='62' r='1.4' fill='#fff' opacity='.7'/><circle cx='370' cy='110' r='1.4' fill='#fff' opacity='.7'/><circle cx='30' cy='90' r='1.4' fill='#fff' opacity='.7'/>
+<path d='M0 196 H400 V225 H0z' fill='#0a1226'/><path d='M0 196 H400' stroke='#facc15' stroke-opacity='.4'/>
+<rect x='10' y='205' width='22' height='4' rx='2' fill='#334155'/><rect x='54' y='205' width='22' height='4' rx='2' fill='#334155'/><rect x='98' y='205' width='22' height='4' rx='2' fill='#334155'/><rect x='142' y='205' width='22' height='4' rx='2' fill='#334155'/><rect x='186' y='205' width='22' height='4' rx='2' fill='#334155'/><rect x='230' y='205' width='22' height='4' rx='2' fill='#334155'/><rect x='274' y='205' width='22' height='4' rx='2' fill='#334155'/><rect x='318' y='205' width='22' height='4' rx='2' fill='#334155'/><rect x='362' y='205' width='22' height='4' rx='2' fill='#334155'/>
+<path d='M140 196 V70 q0 -14 14 -14 h46' stroke='#64748b' stroke-width='6' fill='none' stroke-linecap='round'/>
+<path d='M188 60 h36 l-6 10 h-24z' fill='#94a3b8'/>
+<path d='M194 70 L160 196 H260 L218 70z' fill='url(#t3beam)'/>
+<ellipse cx='206' cy='72' rx='12' ry='4' fill='#fff7d6' filter='url(#t3glow)'/><circle cx='206' cy='74' r='22' fill='#facc15' opacity='.35' filter='url(#t3glow)'/>
+<g transform='translate(70 150)'><rect x='-16' y='-10' width='32' height='20' rx='4' fill='#1d4ed8'/><circle cx='-6' cy='0' r='6' fill='#fde68a'/><path d='M-10 -2 h8 M-10 2 h8' stroke='#b45309'/><text x='0' y='26' font-size='9' fill='#94a3b8' text-anchor='middle' font-weight='700'>LDR</text></g>
+<path d='M90 150 q30 -30 60 -10' stroke='#facc15' stroke-dasharray='3 4' fill='none' stroke-opacity='.7'/></g>
+<g transform='translate(14 14)'><rect width='86' height='24' rx='12' fill='#ffffff' fill-opacity='.08' stroke='#ffffff' stroke-opacity='.18'/>
+<circle cx='14' cy='12' r='4' fill='#facc15'/><text x='24' y='16.5' font-size='11' font-weight='800' fill='#fff' letter-spacing='1'>P03</text>
+<text x='50' y='16.5' font-size='9' font-weight='700' fill='#cbd5e1'>UNO</text></g>
+<text x='388' y='212' font-size='64' font-weight='900' fill='#fff' fill-opacity='.06' text-anchor='end'>03</text>
+<rect x='.5' y='.5' width='399' height='224' fill='none' stroke='#fff' stroke-opacity='.06'/>
+</svg>
