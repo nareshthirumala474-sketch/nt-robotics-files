@@ -21,30 +21,54 @@
   function chips(p){return p.components.map(function(c){return'<span>'+h(C[c[0]][0].split(' (')[0])+(c[1]>1?' ×'+c[1]:'')+'</span>'}).join('')}
 
   /* ---------- library page ---------- */
+
   function renderLibrary(){
-    var lv = ['All'].concat(D.levels);
-    view.innerHTML =
-    '<section class="hero wrap"><span class="eyebrow">NT-ROBOTICS • ARDUINO UNO</span><h1>ARDUINO UNO PROJECTS LIBRARY</h1>'+
-    '<p>From Basic LED Experiments to Real-World Embedded Systems Projects</p>'+
-    '<div class="stats"><div class="stat"><b id="ntr-count">'+P.length+'</b>Projects</div><div class="stat"><b>'+P.length+'</b>PDF Reports</div><div class="stat"><b>100%</b>Free &amp; Open</div></div></section>'+
-    '<section class="wrap" id="projects"><div class="tools"><input id="ntr-q" type="search" placeholder="Search projects, components…" aria-label="Search projects">'+
-    '<div class="filters">'+lv.map(function(l,i){return'<button class="fbtn'+(i?'':' on')+'" data-l="'+l+'">'+l+'</button>'}).join('')+'</div></div>'+
+    var CATS=D.cats, R=D.roadmap, built=P.length, total=R.length;
+    var bySlug={}; P.forEach(function(p){bySlug[p.num]=p});
+    var state={cat:'all',lvl:'All',show:'built',q:''};
+    function catCount(id){var b=P.filter(function(p){return p.cat===id}).length,t=R.filter(function(r){return r.cat===id&&!r.built}).length;return [b,b+t]}
+    var pct=Math.round(built/(built+R.filter(function(r){return !r.built}).length)*100);
+    view.innerHTML=
+    '<section class="v2hero wrap"><span class="kick">NT-ROBOTICS · Arduino UNO</span>'+
+    '<h1>Arduino UNO <em>Projects</em> Library</h1>'+
+    '<p>Complete, original projects — wiring diagrams, tested Arduino code and printable PDF reports. From your first LED to science-exhibition models.</p>'+
+    '<div class="kpis"><div class="kpi"><b>'+built+'</b><span>Projects ready</span></div><div class="kpi"><b>300+</b><span>Planned</span></div><div class="kpi"><b>'+CATS.length+'</b><span>Categories</span></div><div class="kpi"><b>Free</b><span>PDF + Code</span></div></div>'+
+    '<div class="prog"><div class="bar"><i style="width:'+pct+'%"></i></div><small><span>Library progress</span><span>'+pct+'% built</span></small></div></section>'+
+    '<section class="wrap" id="projects"><div class="cats" id="ntr-cats">'+
+      '<button class="cat on" data-c="all"><span class="ci"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg></span><b>All Categories</b><small>Every project in the library.</small><em>'+built+' ready</em></button>'+
+      CATS.map(function(c){var n=catCount(c.id);return '<button class="cat" data-c="'+c.id+'"><span class="ci"><svg viewBox="0 0 24 24">'+c.svg+'</svg></span><b>'+h(c.name)+'</b><small>'+h(c.desc)+'</small><div class="bar"><i style="width:'+Math.round(n[0]/Math.max(1,n[1])*100)+'%"></i></div><em>'+n[0]+' / '+n[1]+' ready</em></button>'}).join('')+
+    '</div><div class="tools2"><input id="ntr-q" type="search" placeholder="Search projects or components — e.g. servo, ultrasonic, LCD" aria-label="Search projects">'+
+      '<div class="seg" id="ntr-lvl">'+['All','Beginner','Intermediate','Advanced'].map(function(l,i){return '<button data-l="'+l+'"'+(i?'':' class="on"')+'>'+l+'</button>'}).join('')+'</div>'+
+      '<div class="seg" id="ntr-show"><button data-s="built" class="on">Ready</button><button data-s="all">Full roadmap</button></div></div>'+
+    '<div class="gh"><h2 id="ntr-title">All projects</h2><span id="ntr-count"></span></div>'+
     '<div class="grid" id="ntr-grid">'+P.map(function(p,i){return(
-      '<article class="card" style="animation-delay:'+(i*70)+'ms" data-level="'+p.level+'" data-text="'+h((p.title+' '+p.short+' '+p.components.map(function(c){return C[c[0]][0]}).join(' ')).toLowerCase())+'">'+
+      '<article class="card" style="animation-delay:'+(i%12*50)+'ms" data-cat="'+p.cat+'" data-level="'+p.level+'" data-text="'+h((p.title+' '+p.short+' '+p.components.map(function(c){return C[c[0]][0]}).join(' ')).toLowerCase())+'">'+
       '<a class="thumb" href="#/project/'+p.slug+'" aria-label="'+h(p.title)+'">'+p.thumb+'</a><div class="body">'+
-      '<div class="meta"><span class="num">PROJECT '+String(p.num).padStart(2,'0')+'</span><span class="badge b-'+p.level+'">'+p.level+'</span><span class="num">⏱ '+p.time+'</span></div>'+
+      '<div class="meta"><span class="num">P'+String(p.num).padStart(2,'0')+'</span><span class="badge b-'+p.level+'">'+p.level+'</span><span class="num">⏱ '+p.time+'</span></div>'+
       '<h3>'+h(p.title)+'</h3><p>'+h(p.short)+'</p><div class="chips">'+chips(p)+'</div>'+
-      '<div class="actions"><a class="btn btn-p" href="#/project/'+p.slug+'">View Project</a><a class="btn btn-o" href="'+pdfUrl(p)+'" target="_blank" rel="noopener" download>⬇ PDF</a></div></div></article>')}).join('')+
-    '</div><div class="empty" id="ntr-empty">No projects match your search.</div></section>'+
-    '<section class="wrap" id="components"><h2 style="font-size:26px;margin-top:20px">Component Gallery</h2><p style="color:var(--mut);margin-top:-6px">Every part used across the six projects. Real photographs are marked <b style="color:#86efac">Photograph</b>; parts still awaiting photos are clearly marked <b style="color:#fdba74">Illustration</b>.</p><div class="gal">'+Object.keys(C).map(compCard).join('')+'</div></section>'+
-    '<section class="wrap" id="about"><div class="about"><div><h2>About NT-ROBOTICS</h2><p style="color:var(--mut)">NT-ROBOTICS is an embedded systems and robotics learning platform founded by <b style="color:#fff">'+h(D.author)+'</b>. We create practical, exhibition-ready projects with verified circuits, complete code and professional documentation – so students, teachers and makers can <b style="color:#fff">Learn. Build. Innovate.</b></p></div>'+
-    '<div><ul><li>Step-by-step project guides</li><li>Tested Arduino C++ code (.ino)</li><li>Wiring tables &amp; circuit diagrams</li><li>Printable PDF project reports</li><li>Science-exhibition ready</li></ul></div></div></section>';
-    var q=document.getElementById('ntr-q'), lvl='All';
-    function apply(){var t=q.value.trim().toLowerCase(),n=0;
-      app.querySelectorAll('.card').forEach(function(c){var ok=(lvl==='All'||c.dataset.level===lvl)&&c.dataset.text.indexOf(t)>-1;c.style.display=ok?'':'none';if(ok)n++});
-      document.getElementById('ntr-count').textContent=n;document.getElementById('ntr-empty').style.display=n?'none':'block'}
-    q.addEventListener('input',apply);
-    app.querySelectorAll('.fbtn').forEach(function(b){b.addEventListener('click',function(){app.querySelectorAll('.fbtn').forEach(function(x){x.classList.remove('on')});b.classList.add('on');lvl=b.dataset.l;apply()})});
+      '<div class="actions"><a class="btn btn-p" href="#/project/'+p.slug+'">View Project</a><a class="btn btn-o" href="'+pdfUrl(p)+'" target="_blank" rel="noopener" download>⬇ PDF</a></div></div></article>')}).join('')+'</div>'+
+    '<div class="soongrid" id="ntr-soon">'+R.filter(function(r){return !r.built}).map(function(r){var c=CATS.filter(function(x){return x.id===r.cat})[0];
+      return '<div class="soon" data-cat="'+r.cat+'" data-text="'+h(r.title.toLowerCase())+'"><span class="sn">#'+r.n+'</span><span><b>'+h(r.title)+'</b><small>'+h(c.name)+' · coming soon</small></span></div>'}).join('')+'</div>'+
+    '<div class="empty" id="ntr-empty">No projects match your search.</div></section>'+
+    '<section class="wrap" id="components"><div class="gh" style="margin-top:44px"><h2>Component Gallery</h2><span>Real photographs are marked</span></div><div class="gal">'+Object.keys(C).filter(function(k){return P.some(function(p){return p.components.some(function(c){return c[0]===k})})}).map(compCard).join('')+'</div></section>'+
+    '<section class="wrap" id="about"><div class="about"><div><span class="kick">About</span><h2 style="margin-top:12px">NT-ROBOTICS</h2><p style="color:var(--mut)">An embedded-systems and robotics learning platform founded by <b style="color:#fff">'+h(D.author)+'</b> in Gadwal, Telangana, India. Every project here is original — written, wired and documented for students, makers and science exhibitions.</p></div>'+
+    '<div><ul><li>Step-by-step project guides</li><li>Arduino C++ code (.ino) with explanations</li><li>Connection tables &amp; wiring diagrams</li><li>Printable A4 PDF project reports</li><li>Science-exhibition ready</li></ul></div></div></section>';
+    var q=document.getElementById('ntr-q');
+    function apply(){
+      var t=state.q, n=0, s=0;
+      app.querySelectorAll('#ntr-grid .card').forEach(function(c){var ok=(state.cat==='all'||c.dataset.cat===state.cat)&&(state.lvl==='All'||c.dataset.level===state.lvl)&&c.dataset.text.indexOf(t)>-1;c.style.display=ok?'':'none';if(ok)n++});
+      app.querySelectorAll('#ntr-soon .soon').forEach(function(c){var ok=state.show==='all'&&state.lvl==='All'&&(state.cat==='all'||c.dataset.cat===state.cat)&&c.dataset.text.indexOf(t)>-1;c.style.display=ok?'':'none';if(ok)s++});
+      var cn=state.cat==='all'?'All projects':CATS.filter(function(x){return x.id===state.cat})[0].name;
+      document.getElementById('ntr-title').textContent=cn;
+      document.getElementById('ntr-count').textContent=n+' ready'+(state.show==='all'?' · '+s+' coming soon':'');
+      document.getElementById('ntr-soon').style.display=s?'':'none';
+      document.getElementById('ntr-empty').style.display=(n+s)?'none':'block';
+    }
+    q.addEventListener('input',function(){state.q=q.value.trim().toLowerCase();apply()});
+    function seg(id,key,attr){app.querySelectorAll('#'+id+' button').forEach(function(b){b.addEventListener('click',function(){app.querySelectorAll('#'+id+' button').forEach(function(x){x.classList.remove('on')});b.classList.add('on');state[key]=b.dataset[attr];apply()})})}
+    seg('ntr-lvl','lvl','l'); seg('ntr-show','show','s');
+    app.querySelectorAll('.cat').forEach(function(b){b.addEventListener('click',function(){app.querySelectorAll('.cat').forEach(function(x){x.classList.remove('on')});b.classList.add('on');state.cat=b.dataset.c;apply()})});
+    apply();
   }
 
   /* ---------- project page ---------- */
