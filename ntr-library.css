@@ -181,6 +181,25 @@
 #ntr-app .card:hover .thumb img{transform:scale(1.06)}
 #ntr-app .ntr-spin{width:38px;height:38px;margin:0 auto;border-radius:50%;border:3px solid rgba(226,182,92,.2);border-top-color:var(--gold);animation:ntrspin .8s linear infinite}
 @keyframes ntrspin{to{transform:rotate(360deg)}}
+
+/* ---- full width inside the Blogger page + layout that adapts to the space available ---- */
+body:has(#ntr-app) .toc-box,body:has(#ntr-app) .toc-inline,body:has(#ntr-app) #tocBox,body:has(#ntr-app) #tocInline{display:none!important}
+body:has(#ntr-app) .container.layout{grid-template-columns:minmax(0,1fr)!important;grid-template-areas:'content' 'widgets'!important}
+body:has(#ntr-app) .article,body:has(#ntr-app) .content{max-width:none!important;width:100%!important}
+body:has(#ntr-app) .article-head{display:none!important}
+#ntr-app{container-type:inline-size;max-width:100%;overflow:hidden}
+#ntr-app .sec,#ntr-app .layout>*{min-width:0}
+#ntr-app .diagram svg,#ntr-app .flow svg{max-width:100%;height:auto;display:block}
+#ntr-app .codebox pre{overflow-x:auto;max-width:100%}
+#ntr-app .tablewrap{overflow-x:auto}
+@container (max-width:980px){
+ #ntr-app .layout{grid-template-columns:1fr!important}
+ #ntr-app .toc{position:static!important;max-height:none!important;display:flex;flex-wrap:wrap;gap:4px}
+ #ntr-app .toc b{width:100%}
+ #ntr-app .toc a{padding:5px 10px;border:1px solid var(--line);border-radius:99px;font-size:12.5px}
+ #ntr-app .phead{grid-template-columns:1fr!important}
+}
+@container (max-width:600px){#ntr-app .toc{display:none!important}#ntr-app .sec{padding:16px!important}}
 /* --- v2 home --- */
 #ntr-app .v2hero{padding:60px 0 26px;text-align:center}
 #ntr-app .kick{display:inline-flex;align-items:center;gap:10px;font:600 11px var(--fm);letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
