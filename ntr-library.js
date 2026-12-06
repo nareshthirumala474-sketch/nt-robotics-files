@@ -23,7 +23,7 @@
   /* ---------- library page ---------- */
 
   var DBASE = CFG.dataBaseUrl || PDF_BASE;
-  function thumbImg(p){return '<img src="'+DBASE+'t-'+p.slug+'.svg" alt="" loading="lazy" decoding="async" width="400" height="225">'}
+  function thumbImg(p){return '<img src="'+DBASE+(p.th?'th-'+p.slug+'.jpg':'t-'+p.slug+'.svg')+'" alt="" loading="lazy" decoding="async" width="400" height="225">'}
   var pending={};
   function loadFull(p,cb){
     if(p._full){cb&&cb();return}
