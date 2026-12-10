@@ -49,7 +49,7 @@
     '<section class="v2hero wrap"><span class="kick">NT-ROBOTICS · Arduino UNO</span>'+
     '<h1>Arduino UNO <em>Projects</em> Library</h1>'+
     '<p>Complete, original projects — wiring diagrams, tested Arduino code and printable PDF reports. From your first LED to science-exhibition models.</p>'+
-    '<div class="kpis"><div class="kpi"><b>'+built+'</b><span>Projects ready</span></div><div class="kpi"><b>300+</b><span>Planned</span></div><div class="kpi"><b>'+CATS.length+'</b><span>Categories</span></div><div class="kpi"><b>Free</b><span>PDF + Code</span></div></div>'+
+    '<div class="kpis"><div class="kpi"><b>'+built+'</b><span>Projects ready</span></div><div class="kpi"><b>3</b><span>Skill levels</span></div><div class="kpi"><b>'+CATS.length+'</b><span>Categories</span></div><div class="kpi"><b>Free</b><span>PDF + Code</span></div></div>'+
     '<div class="prog"><div class="bar"><i style="width:'+pct+'%"></i></div><small><span>Library progress</span><span>'+pct+'% built</span></small></div></section>'+
     '<section class="wrap" id="projects"><div class="cats" id="ntr-cats">'+
       '<button class="cat on" data-c="all"><span class="ci"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg></span><b>All Categories</b><small>Every project in the library.</small><em>'+built+' ready</em></button>'+
