@@ -1,0 +1,6 @@
+/* Shared by every screen: the Times-style font (Tinos) and the scroll animation. */
+@font-face{font-family:Tinos;font-weight:400;font-display:block;src:url(font/tinos-regular.ttf)}
+@font-face{font-family:Tinos;font-weight:700;font-display:block;src:url(font/tinos-bold.ttf)}
+/* .rv: waiting, almost clear so that the phone draws it ahead. .ry: shown, until the page rests. See ui.js */
+.rv{opacity:.01;will-change:transform,opacity}.ry{will-change:transform,opacity}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1}}
